@@ -47,6 +47,14 @@ nav a[aria-current="page"]{
   background-color: #184d60;
   border-radius: 50% 20% / 10% 40%;;
 }
+/* WEB-31 : Harmoniser marges et espacements. */
+  h1, h2,.indicateurs,dd,.intro p  {
+    margin:0;
+    padding:0;
+  }
+.barre,.pied  {
+  padding-block: 1rem;
+}
 
 
 .conteneur {
@@ -67,7 +75,6 @@ nav a[aria-current="page"]{
 
 .barre {
   justify-content: space-between;
-  padding-block: 0.95rem;
 }
 
 .marque, nav a {
@@ -103,23 +110,18 @@ main { padding-block: 2rem; }
 }
 
 h1 {
-  margin: 0;
   font-size: clamp(1.65rem, 4.5vw, 2.85rem);
   line-height: 1.15;
 }
 
 .intro p {
   max-width: 62ch;
-  margin: 0.75rem 0 0;
 }
-
-h2 { margin: 0 0 0.75rem; }
 
 .indicateurs {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: 0.8rem;
-  margin: 0;
 }
 
 .indicateurs div, .bloc, .tableau {
@@ -131,7 +133,6 @@ h2 { margin: 0 0 0.75rem; }
 .bloc p { max-width: 68ch; }
 
 dd {
-  margin: 0;
   color: #12516b;
   font-size: 2rem;
   font-weight: 700;
@@ -165,7 +166,6 @@ tbody tr:nth-child(even) { background: #f5f8fb; }
 
 .pied {
   margin-top: auto;
-  padding-block: 0.85rem;
   border-top: 1px solid #d5e0eb;
   font-size: 0.9rem;
 }
