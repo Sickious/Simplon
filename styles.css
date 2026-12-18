@@ -26,8 +26,14 @@ body {
     background: #fff;
   }
 /* Couleur simplon tech */
-  a.marque, .pied{
+  a.marque{
     color: #CE0033;
+}
+
+/* WEB-03 Le texte du pied de page est difficilement lisible. */
+.pied{
+  background-color: #10293f;
+  color: #fff;
 }
 
 /* Images Veilles Sanitaires WEB02-20*/
