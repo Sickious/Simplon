@@ -6,7 +6,7 @@ function afficherIndicateurs(epidemies) {
     const epidemie = epidemies[i];
 
     // Une date de fin nulle indique que l’épidémie est encore active.
-    if (epidemie.dateFin !== null) {
+    if (epidemie.dateFin === null) {
       totalActives++;
     }
 
