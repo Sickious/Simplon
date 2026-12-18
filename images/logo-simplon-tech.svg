@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" width="365.35" height="364.63" viewBox="0 0 365.35 364.63">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ce0033;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Calque_1-2" data-name="Calque 1">
+    <path id="Vector_8" data-name="Vector 8" class="cls-1" d="m182.67,0C81.81,0,0,81.65,0,182.32s81.81,182.32,182.67,182.32,182.67-81.65,182.67-182.32S283.54,0,182.67,0Zm0,317.09c-74.62,0-135.04-60.38-135.04-134.78S108.05,47.54,182.67,47.54s135.04,60.38,135.04,134.78-60.5,134.78-135.04,134.78Z"/>
+    <path id="Vector_9" data-name="Vector 9" class="cls-1" d="m204.33,115.67h-45.75v45.75h45.75v-45.75Z"/>
+    <path id="Vector_10" data-name="Vector 10" class="cls-1" d="m204.33,194.59h-45.75v126.65h45.75v-126.65Z"/>
+    <rect class="cls-1" x="88.59" y="112.12" width="191.45" height="50.07"/>
+  </g>
+</svg>
