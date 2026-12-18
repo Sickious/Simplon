@@ -10,6 +10,18 @@ body {
   font: 1rem/1.6 system-ui, sans-serif;
 }
 
+/* logo simplon tech */
+  .logo-simplon-tech{
+    max-width: 2.5vw;
+  }
+  .simplonTitre{
+    margin-left: 1vw;
+  }
+
+  .marque{
+    display: flex;
+  }
+
 /* Background color */
 .pied, .indicateurs div, .bloc, .tableau, .entete, select {
   background: #fff;
