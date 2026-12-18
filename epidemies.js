@@ -18,13 +18,13 @@ function afficherEpidemies() {
       dateFin = '—';
     }
 
-    if (filtre.value !== 'Toutes' && filtre.value === statut) {
+    if (filtre.value !== 'Toutes' && filtre.value !== statut) {
       continue;
     }
 
     const ligne = document.createElement('tr');
     // L’ordre des valeurs correspond à celui des colonnes définies dans le HTML.
-    const valeurs = [epidemie.nom, epidemie.zone, epidemie.dateDebut, dateFin, statut];
+    const valeurs = [epidemie.nom, epidemie.zone, epidemie.dateDebut, dateFin, epidemie.nombreInfectes, statut];
     for (let j = 0; j < valeurs.length; j++) {
       const cellule = document.createElement('td');
       cellule.textContent = valeurs[j];
