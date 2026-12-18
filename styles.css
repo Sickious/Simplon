@@ -10,31 +10,30 @@ body {
   font: 1rem/1.6 system-ui, sans-serif;
 }
 
-/* logo simplon tech */
+/* logo simplon tech WEB16-17 */
     .logo-simplon-tech{
-      max-width: 8%;
-    }
-    .simplonTitre{
-      margin-left: 3%;
-    }
+        max-width: 8%;
+      }
+      .simplonTitre{
+        margin-left: 3%;
+      }
+      .marque{
+        display: flex;
+      }
 
-    .marque{
-      display: flex;
-    }
-
-/* Background color */
-.pied, .indicateurs div, .bloc, .tableau, .entete, select {
-  background: #fff;
-}
+/* Background color WEB-32  */
+  .pied, .indicateurs div, .bloc, .tableau, .entete, select {
+    background: #fff;
+  }
 /* Couleur simplon tech */
-a.marque, .pied{
-  color: #CE0033;
+  a.marque, .pied{
+    color: #CE0033;
 }
 
-/* Images Veilles Sanitaires */
-.veille-sanitaire{
-  max-width: 100%;
-}
+/* Images Veilles Sanitaires WEB02-20*/
+  .veille-sanitaire{
+    max-width: 100%;
+  }
 
 .conteneur {
   width: min(100% - 2rem, 64rem);
