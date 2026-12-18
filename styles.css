@@ -41,6 +41,15 @@ body {
     max-width: 100%;
   }
 
+/* Web WEB-18 Distinguer visuellement la page active*/
+nav a[aria-current="page"]{
+  color: #fff;
+  padding: 1vw;
+  background-color: #184d60;
+  border-radius: 50% 20% / 10% 40%;;
+}
+
+
 .conteneur {
   width: min(100% - 2rem, 64rem);
   margin-inline: auto;
@@ -70,6 +79,7 @@ body {
 .marque, [aria-current="page"] { font-weight: 700; }
 nav a:hover, [aria-current="page"] { text-decoration: underline; }
 main { padding-block: 2rem; }
+
 
 .intro {
   margin-bottom: 1.75rem;
