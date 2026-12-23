@@ -43,9 +43,17 @@ body {
 /* Web WEB-18 Distinguer visuellement la page active*/
 nav a[aria-current="page"]{
   color: #fff;
-  padding: 1vw;
+  padding: 0.4vw;
   background-color: #184d60;
-  border-radius: 50% 20% / 10% 40%;;
+  border-radius: 15%;
+}
+/* WEB-31 : Harmoniser marges et espacements. */
+  h1, h2,.indicateurs,dd,.intro p  {
+    margin:0;
+    padding:0;
+  }
+.barre,.pied  {
+  padding-block: 1rem;
 }
 /* WEB-31 : Harmoniser marges et espacements. */
   h1, h2,.indicateurs,dd,.intro p  {
